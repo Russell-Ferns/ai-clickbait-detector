@@ -1,0 +1,11 @@
+# Ignore the virtual environment and its heavy libraries
+.env/
+
+# Ignore the massive AI model folder
+my_clickbait_model/
+
+# Ignore local datasets (it is best practice not to host data on GitHub)
+*.csv
+
+# Ignore Python cache files
+__pycache__/
